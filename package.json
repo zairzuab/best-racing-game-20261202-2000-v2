@@ -1,0 +1,1 @@
+{"name":"apex-afterglow","private":true,"type":"module","scripts":{"start":"node serve.ts","test":"node tests/simulation.mjs","build":"node main.ts","capture":"node tools/capture.mjs"}}
